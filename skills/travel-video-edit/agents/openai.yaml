@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行视频剪辑"
+  short_description: "剪出亲友旅行的故事，匹配动漫与实拍，处理配乐、字幕、封面和逐帧复核"
+  default_prompt: "使用 $travel-video-edit 按我指定的阶段处理旅行视频，保留有趣的现场互动，按需精剪或复核。"

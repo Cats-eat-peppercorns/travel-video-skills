@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.ruff_cache/
+.DS_Store
+Thumbs.db
+/demo/
+/output/
+*.zip
+*.mp4
+*.onnx
+MVIMG_*.jpg

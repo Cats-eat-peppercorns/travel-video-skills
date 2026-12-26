@@ -1,0 +1,4 @@
+interface:
+  display_name: "巡礼照片动起来 · 小米长实况"
+  short_description: "把巡礼实拍和人物动作合成短片，逐页打包为小米手机可尝试发布的长实况照片"
+  default_prompt: "用 $xiaomi-motion-photo 把我给的素材做成一组能左右翻页的小米长实况，一处场景一张，保留完整动作。"
