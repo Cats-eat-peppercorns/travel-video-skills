@@ -28,6 +28,12 @@
 
 > 用 $travel-video-edit 看一下「旅行原片」。保留朋友找路和互相吐槽的完整对话，删掉重复乘车和等餐。先出一版 16∶9 横屏审片稿，等我确认剪辑再精校字幕。不要改原文件。
 
+### 让同一个动作从动画接进实景
+
+> 用 $travel-video-edit 剪一段鸭川风格的巡礼。用我提供的动画，牵手时让人物动作接着走，只把身后的桥换成我拍的桥。偶尔插一张我拍成的照片。片尾跟音乐轮切，把沿途的印章依次收成星星，再出片名。
+
+[鸭川式分镜和合成](skills/travel-video-edit/references/river-cut.md) · [卡点轮切与片尾时间表](skills/travel-video-edit/references/rhythm-ed.md) · [落点换算脚本](skills/travel-video-edit/scripts/cue_frames.py)
+
 ### 让巡礼照动起来
 
 > 用 $travel-video-edit 和 $xiaomi-motion-photo 对齐我提供的实拍和人物动作片段。先让手里的剧照清晰，放下卡片后把焦点交给实景。人物转身时注意扶手遮挡和头发边缘。先给我看一个镜头，再做整组。
